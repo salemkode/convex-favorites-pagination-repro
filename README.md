@@ -2,6 +2,8 @@
 
 Minimal web reproduction for [get-convex/convex-backend#505](https://github.com/get-convex/convex-backend/issues/505).
 
+**Live demo:** [convex-favorites-cursor-repro.jyrwkv74p4.chatgpt.site](https://convex-favorites-cursor-repro.jyrwkv74p4.chatgpt.site)
+
 The backend reads a viewer's favorite IDs, builds a data-dependent filter, then paginates the filtered `items` query. The web client runs the same paginated function twice—favorites and non-favorites—and combines the results.
 
 ## Run with Convex
